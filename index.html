@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Rose Day</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BACKGROUND GIFS -->
+  <div id="bgGifs" class="bg-gifs"></div>
+
+  <!-- MUSIC -->
+  <audio id="bgMusic" src="music.mp3" loop></audio>
+
+  <main class="page">
+
+    <!-- LANDING -->
+    <section id="landing" class="card glow">
+      <div class="star-rain">
+        <span class="star">★</span>
+        <span class="star">✦</span>
+        <span class="star">✧</span>
+        <span class="star">★</span>
+        <span class="star">✦</span>
+        <span class="star">✧</span>
+        <span class="star">★</span>
+        <span class="star">✦</span>
+        <span class="star">✧</span>
+        <span class="star">★</span>
+      </div>
+
+      <p class="tag">Day 01 · Rose Day</p>
+
+      <h1>
+        Happy Rose Day<br />
+        <span>to my dear Affrah 🌹</span>
+      </h1>
+
+      <button id="openMemories">🌹 Open</button>
+      <p class="tap-note">Tap anywhere to start the music 🎵</p>
+    </section>
+
+    <!-- MEMORIES -->
+    <section id="memories" class="card glow hidden">
+      <div class="star-rain">
+        <span class="star">★</span>
+        <span class="star">✦</span>
+        <span class="star">✧</span>
+        <span class="star">★</span>
+        <span class="star">✦</span>
+        <span class="star">✧</span>
+        <span class="star">★</span>
+        <span class="star">✦</span>
+        <span class="star">✧</span>
+        <span class="star">★</span>
+      </div>
+
+      <h2 class="mem-title">My Baby 💖</h2>
+
+      <div class="photo-row">
+        <img src="images/pic1.jpg" class="memory" />
+        <img src="images/pic2.jpg" class="memory" />
+        <img src="images/pic3.jpg" class="memory" />
+        <img src="images/pic4.jpg" class="memory" />
+      </div>
+
+      <div class="compliment" id="compliment"></div>
+
+      <div class="final-message" id="finalMessage">
+        No matter how many roses bloom…<br />
+        you’ll always be my favorite one 🌹❤️
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
