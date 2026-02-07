@@ -4,11 +4,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const openBtn = document.getElementById("openMemories");
   const landing = document.getElementById("landing");
   const memories = document.getElementById("memories");
-  const gifContainer = document.getElementById("bgGifs");
 
   const photos = document.querySelectorAll(".memory");
   const complimentEl = document.getElementById("compliment");
   const finalMessage = document.getElementById("finalMessage");
+  const gifContainer = document.getElementById("bgGifs");
 
   document.body.addEventListener("click", () => {
     music.volume = 0.6;
@@ -30,9 +30,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const compliments = [
     "You make everything better 💖",
-    "My favorite person 🌹",
-    "Forever my rose 🌸",
-    "Every day with you is special ❤️"
+    "My strongest support 🌹",
+    "Forever my blessing 🌸",
+    "Every day with you is a gift ❤️"
   ];
 
   let ci = 0;
@@ -42,23 +42,14 @@ document.addEventListener("DOMContentLoaded", () => {
     complimentEl.textContent = compliments[ci];
   },4000);
 
-  /* BACKGROUND GIFS — PERFECT REFERENCE */
-  const gifs = Array.from({ length: 10 }, (_, i) => `gifs/gif${i + 1}.gif`);
-
-  for (let i = 0; i < 200; i++) {
+  const gifs = Array.from({length:10},(_,i)=>`gifs/gif${i+1}.gif`);
+  for(let i=0;i<120;i++){
     const img = document.createElement("img");
-    img.src = gifs[Math.floor(Math.random() * gifs.length)];
+    img.src = gifs[Math.floor(Math.random()*gifs.length)];
     img.className = "bg-gif";
-
-    img.style.top = Math.random() * 100 + "%";
-    img.style.left = Math.random() * 100 + "%";
-    img.style.width = 40 + Math.random() * 60 + "px";
-    img.style.opacity = 0.15 + Math.random() * 0.25;
-
-    const rotation = Math.random() * 60 - 30;
-    img.style.setProperty("--rotate", rotation + "deg");
-
+    img.style.top = Math.random()*100+"%";
+    img.style.left = Math.random()*100+"%";
+    img.style.setProperty("--rotate", `${Math.random()*70-35}deg`);
     gifContainer.appendChild(img);
   }
-
 });
